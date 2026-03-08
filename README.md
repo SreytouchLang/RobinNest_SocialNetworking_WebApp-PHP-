@@ -13,9 +13,9 @@ This project was developed as part of **DEV640 | Spring 2026** following the *Le
 
 ## 👥 Team Members
 
-- Your Name *(replace with your full name)*
+- Sreytouch Lang
 - Shehroz Mirza
-- M. Panchal
+- Panchal
 
 ---
 
@@ -190,4 +190,4 @@ This project is for **educational purposes only** as part of DEV640 coursework.
 
 ---
 
-*DEV640 | Spring 2026 | Professor Jamsa*
+*DEV640 | Spring 2026 | Professor: Kris Jamsa*
